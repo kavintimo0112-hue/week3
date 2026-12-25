@@ -1,0 +1,13 @@
+Student Performance Prediction
+
+Dataset Used: A small synthetic student performance dataset (Dataset.csv) with 20 records, of which 13 are Pass and 7 are Fail. Two values were missing, one in Study Hours and one in Attendance. The data was split into 16 training and 4 testing records, and missing values were filled using the mean of the training data.
+
+Features Selected: Study Hours, Attendance, Previous Marks and Assignment Score were used as features. The target is Result, where 1 means Pass and 0 means Fail.
+
+Model Used: Logistic Regression from Scikit-learn was used because the target has only two classes. The features were scaled with StandardScaler so that they are on a similar range.
+
+Results and Accuracy: The model reached 100% accuracy on the test data, predicting all 4 records correctly. It was also tried on three new students. The first and third were predicted to Pass, while the second, who had low study hours, attendance and marks, was predicted to Fail.
+
+Limitations: The dataset is very small, so 100% accuracy on 4 records does not show how well the model would work on real students. Passing and failing students are also clearly separated in this data, which makes prediction easy. Factors such as health, sleep and exam difficulty are not included.
+
+Future Improvements: I would collect a larger real dataset, use cross-validation for a more reliable accuracy estimate, include more features, and compare Logistic Regression with a Decision Tree.
